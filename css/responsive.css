@@ -1,0 +1,424 @@
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 1rem 0;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        display: none;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 0.75rem 1.5rem;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .nav-menu a:last-child {
+        border-bottom: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    /* Hero Section */
+    .hero .container {
+        grid-template-columns: 1fr;
+        padding: 3rem 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    /* Features Grid */
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .security-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    /* Payment Page */
+    .payment-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-form-section {
+        padding: 1.5rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Card Icons */
+    .card-icons {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .card-option {
+        flex: 1;
+        min-width: calc(50% - 0.25rem);
+        justify-content: center;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    /* Base */
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Navigation */
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .logo-text {
+        display: none;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 3rem 0;
+    }
+
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero-image {
+        display: none;
+    }
+
+    /* Sections */
+    .features,
+    .security,
+    .cta-section {
+        padding: 3rem 0;
+    }
+
+    .features h2,
+    .security h2,
+    .cta-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .security-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .security-item h4 {
+        font-size: 1rem;
+    }
+
+    /* Payment Page */
+    .payment-container {
+        padding: 1rem 0;
+    }
+
+    .payment-form-section {
+        padding: 1rem;
+        border-radius: 0.5rem;
+    }
+
+    .form-header {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-header p {
+        font-size: 0.9rem;
+    }
+
+    .amount-display {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .amount {
+        font-size: 2rem;
+    }
+
+    .payment-tabs {
+        gap: 0.5rem;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-btn {
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    /* Form */
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input,
+    .form-group select {
+        padding: 0.6rem;
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+
+    .card-option {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .card-option span {
+        display: none;
+    }
+
+    /* Modal */
+    .modal-content {
+        width: 95%;
+        padding: 1.5rem;
+    }
+
+    .modal-header h3 {
+        font-size: 1.3rem;
+    }
+
+    .success-icon,
+    .error-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+
+    .success-modal h2,
+    .error-modal h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .footer-section h5 {
+        margin-bottom: 0.75rem;
+    }
+
+    .footer-section p,
+    .footer-section ul {
+        font-size: 0.9rem;
+    }
+}
+
+/* Extra Small (320px) */
+@media (max-width: 320px) {
+    .hero-content h1 {
+        font-size: 1.3rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .form-header h1 {
+        font-size: 1.3rem;
+    }
+
+    .currency {
+        font-size: 1.2rem;
+    }
+
+    .amount {
+        font-size: 1.8rem;
+    }
+}
+
+/* Landscape Mode */
+@media (max-height: 600px) {
+    .hero {
+        padding: 2rem 0;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-content p {
+        margin-bottom: 1rem;
+    }
+
+    .hero-buttons {
+        gap: 0.5rem;
+    }
+
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Large Screens (1440px and above) */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .payment-wrapper {
+        grid-template-columns: 1fr 380px;
+        gap: 2.5rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .payment-tabs,
+    .btn,
+    .modal {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .payment-form-section,
+    .security-sidebar {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: #1F2937;
+        --text-color: #F3F4F6;
+        --text-light: #D1D5DB;
+        --border-color: #374151;
+    }
+
+    body {
+        background-color: var(--background-color);
+        color: var(--text-color);
+    }
+
+    .navbar,
+    .payment-form-section,
+    .modal-content,
+    .security-badge,
+    .trust-indicators,
+    .payment-info,
+    .feature-card {
+        background: #111827;
+        color: var(--text-color);
+    }
+
+    .feature-card {
+        background: #1F2937;
+        border-color: #374151;
+    }
+
+    .form-group input,
+    .form-group select {
+        background: #111827;
+        color: var(--text-color);
+        border-color: #374151;
+    }
+
+    .amount-display {
+        background: linear-gradient(135deg, #1555c0 0%, #1247a8 100%);
+    }
+
+    .qr-scanner-container {
+        background: #1F2937;
+    }
+
+    .card-option {
+        border-color: #374151;
+    }
+
+    .card-option:has(input:checked) {
+        background: rgba(31, 105, 219, 0.15);
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .btn,
+    .card-option,
+    .tab-btn {
+        padding: 0.75rem 1.5rem;
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .form-group input,
+    .form-group select {
+        padding: 0.75rem;
+        min-height: 44px;
+    }
+
+    .feature-card:hover {
+        transform: none;
+    }
+}
